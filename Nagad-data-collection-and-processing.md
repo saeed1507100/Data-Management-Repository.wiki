@@ -6,28 +6,26 @@ We will collect nagad data and process the data in this procedure
 
 ## Business/IT/Supplier Contact Information and contribution part in whole development. 
 
-Tanzidul Islam: +8801610006556
-Nusrat Momtahana: +880 1833184008
-Kayes Ahmad Khan: +8801833182235
-Harun-Or-Rosid: 01833182809
+-Tanzidul Islam: +8801610006556
+-Nusrat Momtahana: +880 1833184008
+-Kayes Ahmad Khan: +8801833182235
+-Harun-Or-Rosid: 01833182809
 
 ## Input details 
-Source details (Example)….
-a.	Source name: Nagad Data
-b.	Source host name: 10.104.69.15
-c.	Transfer Mode: FTP 
-d.	File transfer frequency: Once in a day
-e.	File naming convention: request_report_ddmmyyyy.csv
-f.	File directory: /Nagad-live/report
-g.	File format: 
+-Source details (Example)….
+*	Source name: Nagad Data
+*	Source host name: 10.104.69.15
+*	Transfer Mode: FTP 
+*	File transfer frequency: Once in a day
+*	File naming convention: request_report_ddmmyyyy.csv
+*	File directory: /Nagad-live/report
+*	File format: 
 
 ## Data Description
 |Column|Data Type|Data Meaning|
 |--|--|--| 
 |ID | (Integer) | Unique identifier for each transaction|
 |Timestamp | (Date) | Transaction Timestamp (format : dd/MM/yyyy hh:MM:ss)|
-
-
 |Mobile Number | (String) | Customer msisdn /User Account |
 |Channel| (String) | Events (APP - NID_INFO_APP, USSD- NID_INFO_USSD)|
 |Reference_Info/ Session Id | (String) | Unique reference no/ session id for each transaction depending on APP(reference no) or USSD(session id)|
@@ -40,14 +38,14 @@ g.	File format:
 
 ## Process details
 
-This section details out the processing script/program
+-This section details out the processing script/program
 
-a.	Process Name: Nagad Data processing 
-b.	Script/Program: robi_base_coversion_eod_data_load.sh
-c.	Script/Program written: Linux Shell (bash), Python, PL/SQL, python
-d.	Orchestration: Cron Job
-e.	Frequency: Runs every Day for Once 
-f.	Output: Oracle Table<DWADM.TBL_TRANS_ROBI_BASE_CONVERSION_EOD_DATA>
-g.	Table structure: As in the file field.
+*	Process Name: Nagad Data processing 
+*	Script/Program: robi_base_coversion_eod_data_load.sh
+*	Script/Program written: Linux Shell (bash), Python, PL/SQL, python
+*	Orchestration: Cron Job
+*	Frequency: Runs every Day for Once 
+*	Output: Oracle Table<DWADM.TBL_TRANS_ROBI_BASE_CONVERSION_EOD_DATA>
+*	Table structure: As in the file field.
 
 
