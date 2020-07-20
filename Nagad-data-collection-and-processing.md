@@ -6,13 +6,14 @@ We will collect nagad data and process the data in this procedure
 
 ## Business/IT/Supplier Contact Information and contribution part in whole development. 
 
--Tanzidul Islam: +8801610006556
--Nusrat Momtahana: +880 1833184008
--Kayes Ahmad Khan: +8801833182235
--Harun-Or-Rosid: 01833182809
+* Tanzidul Islam: +8801610006556
+* Nusrat Momtahana: +880 1833184008
+* Kayes Ahmad Khan: +8801833182235
+* Harun-Or-Rosid: 01833182809
 
 ## Input details 
--Source details (Example)….
+Source details (Example)….
+
 *	Source name: Nagad Data
 *	Source host name: 10.104.69.15
 *	Transfer Mode: FTP 
