@@ -39,7 +39,7 @@ Source details (Example)….
 
 ## Process details
 
--This section details out the processing script/program
+This section details out the processing script/program
 
 *	Process Name: Nagad Data processing 
 *	Script/Program: robi_base_coversion_eod_data_load.sh
@@ -49,4 +49,12 @@ Source details (Example)….
 *	Output: Oracle Table<DWADM.TBL_TRANS_ROBI_BASE_CONVERSION_EOD_DATA>
 *	Table structure: As in the file field.
 
+## Dataflow Diagram and Description of every component
 
+## Quality and housekeeping information
+
+Keep data for 6 months
+
+## Basic troubleshooting
+*	If data is not loading?
+**	Check if script log for any error message 
