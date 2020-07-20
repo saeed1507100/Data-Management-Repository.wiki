@@ -1,5 +1,3 @@
-# HANDOVER DOCUMENT
-
 ## Introduction 
 
 We will collect nagad data and process the data in this procedure
@@ -57,4 +55,4 @@ Keep data for 6 months
 
 ## Basic troubleshooting
 *	If data is not loading?
-**	Check if script log for any error message 
+*	Check if script log for any error message 
