@@ -49,6 +49,8 @@ This section details out the processing script/program
 
 ## Dataflow Diagram and Description of every component
 
+![](https://github.com/saeed1507100/Data-Management-Repository/blob/master/nagad.PNG?raw=true)
+
 ## Quality and housekeeping information
 
 Keep data for 6 months
